@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+*.exe
+*.pdb
+
+# Labeled photos and quarantine (never commit user photos)
+已标注/
+.BlueFlyingFishQuarantine/
+quarantine/
+recovery.tsv
+历史标签记录.txt
+
+# Local settings
+*.user
+.vs/
